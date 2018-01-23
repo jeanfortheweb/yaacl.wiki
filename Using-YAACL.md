@@ -109,7 +109,7 @@ export const removeBlogPost = async(blogPost: BlogPost) => {
 }
 ```
 
-This code looks very similar to **createBlogPost**, but yet a little different. Instead of just checking the privileges on the instance, we also check them of the **static object identity** of the blog post too. Why? The current user may lack privileges on the instance, but may have privileges to delete blog posts in general, like an admin. If our check succees we first call **delete** on the yaacl API to remove any perstited privileges for the given blog post. Well, you don't have to, since the blog post will not exist anymore, but let's be clean. Calling **delete** with just an **ObjectIdentity** will delete every relation to it. 
+This code looks very similar to **createBlogPost**, but yet a little different. Instead of just checking the privileges on the instance, we also check them of the **static object identity** of the blog post too. Why? The current user may lack privileges on the instance, but may have privileges to delete blog posts in general, like an admin. If our check succeeds we first call **delete** on the yaacl API to remove any perstited privileges for the given blog post. Well, you don't have to, since the blog post will not exist anymore, but let's be clean. Calling **delete** with just an **ObjectIdentity** will delete every relation to it. 
 
 ## Revoking Privileges
 
