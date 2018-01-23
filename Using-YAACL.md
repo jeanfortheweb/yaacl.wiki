@@ -1,8 +1,8 @@
-In How YAACL Works, we've learned about the system that YAACL uses. With this knowledge, we can now make use of it's API.
+In [How YAACL Works](https://github.com/jeanfortheweb/yaacl/wiki/How-YAACL-Works), we've learned about the system that YAACL uses. With this knowledge, we can now make use of it's API.
 
 The YAACL API is completely based on async/await, so we can write some neat code instead of callback hells.
 
-For this examples we make use of the pseudo code we havbe written in How YAACL Works so everything make a little bit more sense.
+For this examples we make use of the pseudo code we have written in [How YAACL Works](https://github.com/jeanfortheweb/yaacl/wiki/How-YAACL-Works) so everything makes a little bit more sense.
 
 Let's say there is some code in you application that will create a blog post. But first we need to know if the current user has the rights to do so. For this, we define a pseudo module that covers our missing dependencies:
 
@@ -11,11 +11,11 @@ Let's say there is some code in you application that will create a blog post. Bu
 import { User, BlogPost } from './models';
 import { ObjectIdentity } from '@yaacl/core';
 
-export const getCurrentUser(): User => { // ... }
+export const getCurrentUser = (): User => { // ... }
 
-export const async save(blogPost: BlogPost): Promise<any> => { // ... }
-export const async update(blogPost: BlogPost): Promise<any> => { // ... }
-export const async remove(blogPost: BlogPost): Promise<any> => { // ... }
+export const save = async (blogPost: BlogPost): Promise<any> => { // ... }
+export const update = async (blogPost: BlogPost): Promise<any> => { // ... }
+export const remove = async (blogPost: BlogPost): Promise<any> => { // ... }
 ```
 
 Pretty straight forward. Just a couple of pseudo methods that represent some application flow.
