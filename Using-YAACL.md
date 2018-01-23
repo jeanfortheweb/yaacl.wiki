@@ -74,7 +74,9 @@ Oh no, some of our bloggers wrote some bad stuff about YAACL. Let's create an ac
 export const removeBlogPost = async(blogPost: BlogPost) => {
 	const user = getCurrentUser();
 	const grantedOnInstance = await yaacl.granted(user, blogPost, Privileges.REMOVE);
-	const grantedOnType = await yaacl.granted(user, BlogPost.Identity, Privileges.REMOVE);
+	const grantedOnType = await yaacl.granted(
+		user, BlogPost.Identity, Privileges.REMOVE
+	);
 	
 	if(!grantedOnInstance && !grantedOnType) {
 		throw new Error('Not allowed');
@@ -195,7 +197,9 @@ export const discreditUser = async(user: User) => {
 	
 export const createBlogPost = async (blogPost: BlogPost) => {
 	const user = getCurrentUser();
-	const granted = await yaacl.granted(user, BlogPost.Identity, Privileges.CREATE);
+	const granted = await yaacl.granted(
+		user, BlogPost.Identity, Privileges.CREATE
+	);
 	
 	if(granted === false){
 		throw new Error('Not allowed');
@@ -207,8 +211,13 @@ export const createBlogPost = async (blogPost: BlogPost) => {
 
 export const removeBlogPost = async(blogPost: BlogPost) => {
 	const user = getCurrentUser();
-	const grantedOnInstance = await yaacl.granted(user, blogPost, Privileges.REMOVE);
-	const grantedOnType = await yaacl.granted(user, BlogPost.Identity, Privileges.REMOVE);
+	const grantedOnInstance = await yaacl.granted(
+		user, blogPost, Privileges.REMOVE
+	);
+	
+	const grantedOnType = await yaacl.granted(
+		user, BlogPost.Identity, Privileges.REMOVE
+	);
 	
 	if(!grantedOnInstance && !grantedOnType) {
 		throw new Error('Not allowed');
