@@ -85,7 +85,7 @@ export const promoteUser = async (user: User) => {
 	
 export const createBlogPost = async (blogPost: BlogPost) => {
 	const user = getCurrentUser();
-	const granted = await yaacl.granted(user, BlogPost.Identity, BLOG_WRITER_PRIVILEGES);
+	const granted = await yaacl.granted(user, BlogPost.Identity, Privileges.CREATE);
 	
 	if(granted === false){
 		throw new Error('Not allowed');
@@ -132,7 +132,7 @@ export const discreditUser = async(user: User) => {
 	
 export const createBlogPost = async (blogPost: BlogPost) => {
 	const user = getCurrentUser();
-	const granted = await yaacl.granted(user, BlogPost.Identity, BLOG_WRITER_PRIVILEGES);
+	const granted = await yaacl.granted(user, BlogPost.Identity, Privileges.CREATE);
 	
 	if(granted === false){
 		throw new Error('Not allowed');
