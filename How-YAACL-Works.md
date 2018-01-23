@@ -66,7 +66,7 @@ class BlogPost implements ObjectIdentity {
 	public title: string;
 	public contents: string;
 	
-	public getObjectIdentity() {
+	public getObjectId() {
 		return `blogPost:${this.id}`;
 	}
 }
@@ -74,6 +74,35 @@ class BlogPost implements ObjectIdentity {
 
 If we would've loaded a blog post with the id 8932, **getObjectIdentity** would return **blogPost:8932**.
 Yet again we can identify an object in a unique way, and yet again exacly what YAACL needs.
+
+But there is more. Imagine that, later on, you would like to control access on blog posts not only on each individual blog post, but also on the blog post type in general? When a blog post does not exist yet, there is no id for it, but you still want to figure out if the security identity has the right to create one.
+
+There is a pretty simple pattern for this: We just create a static object identity for it:
+
+```ts
+// src/models/BlogPost.ts
+import { ObjectIdentity } from '@yaacl/core'
+import User from './User';
+
+class BlogPost implements ObjectIdentity {
+	public static readonly Identity: ObjectIdentity = {
+		getObjectId: () => 'BlogPost',
+	};
+	
+	public id: Number;
+	public author: User;
+	public title: string;
+	public contents: string;
+	
+	public getObjectId() {
+		return `blogPost:${this.id}`;
+	}
+}
+```
+
+Whoa, what happened here? We used the **ObjectIdentity** interface again to define an inline static property fulfilling it. You don't have to write classes the fulfill the contract as long as the method is defined. We could have define this "static object identity" as seperate class or object like **BlogPostIdentity**, this is up to you.
+
+So later on, whenever you want to check the privileges for a certain blog post instance, you will use this instance of it. But when you want to check the privileges on the blog post type itself, you will use BlogPost.Identity.
 
 ## Privileges
 
