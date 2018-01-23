@@ -13,7 +13,7 @@ import { User, BlogPost } from './models';
 export const getCurrentUser = (): User => { // ... }
 
 export const save = async (model: BlogPost): Promise<any> => { // ... }
-export const update = async (model: BlogPost: Promise<any> => { // ... }
+export const update = async (model: BlogPost): Promise<any> => { // ... }
 export const remove = async (model: BlogPost): Promise<any> => { // ... }
 ```
 
@@ -177,7 +177,7 @@ export const getCurrentUser = (): User => { // ... }
 
 
 export const save = async (model: BlogPost): Promise<any> => { // ... }
-export const update = async (model: BlogPost: Promise<any> => { // ... }
+export const update = async (model: BlogPost): Promise<any> => { // ... }
 export const remove = async (model: BlogPost): Promise<any> => { // ... }
 ```
 
