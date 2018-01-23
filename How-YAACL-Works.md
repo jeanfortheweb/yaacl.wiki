@@ -1,5 +1,3 @@
-# How YAACL Works
-
 In YAACL, we divide things into three categories:
 
 * Security identities (Objects like authenticated users, roles...)
