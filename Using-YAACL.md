@@ -44,6 +44,7 @@ Now that we could have users which are allowed to create blog posts, we can writ
 // src/actions.ts
 import { getCurrentUser, save } from './application';
 import { User, BlogPost } from './models';
+import { Privileges } from '@yaccl/core';
 import yaacl from './yaacl';
 import { BLOG_WRITER_PRIVILEGES } from './constants';
 
@@ -75,6 +76,7 @@ Oh no, some of our bloggers wrote some bad stuff about YAACL. Let's create an ac
 // src/actions.ts
 import { getCurrentUser, save } from './application';
 import { User, BlogPost } from './models';
+import { Privileges } from '@yaccl/core';
 import yaacl from './yaacl';
 import { BLOG_WRITER_PRIVILEGES } from './constants';
 
@@ -117,6 +119,7 @@ Now that we have removed that nasty blog post, let's also remove the authors rig
 // src/actions.ts
 import { getCurrentUser, save } from './application';
 import { User, BlogPost } from './models';
+import { Privileges } from '@yaccl/core';
 import yaacl from './yaacl';
 import { BLOG_WRITER_PRIVILEGES } from './constants';
 
