@@ -21,7 +21,7 @@ Pretty straight forward. Just a couple of pseudo methods that represent some app
 
 ## Setting Privileges
 
-Before we can check any privileges we wirst have to grant those so someone, so let's create some pseudo action that could be called by some interface to update the privileges for a user against blog posts:
+Before we can check any privileges we first have to grant those so someone, so let's create some pseudo action that could be called by some interface to update the privileges for a user against blog posts:
 
 ```ts
 // src/actions.ts
