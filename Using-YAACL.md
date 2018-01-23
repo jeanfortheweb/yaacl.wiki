@@ -34,7 +34,7 @@ export const promoteUser = async (user: User) => {
 }
 ```
 
-So we've written a neat little function what, when called with a user, will give this user the **BLOG\_WRITER\_PRIVILEGES** on the **BlogPost** type itself. In a real world application, of course, you would have some other check here to make sure that the current user has the privilege to set privileges. Privilegeception!
+So we've written a neat little function which, when called with a user, will give this user the **BLOG\_WRITER\_PRIVILEGES** on the **BlogPost** type itself. In a real world application, of course, you would have some other check here to make sure that the current user has the privilege to set privileges. Privilegeception!
 
 ## Checking Privileges
 
