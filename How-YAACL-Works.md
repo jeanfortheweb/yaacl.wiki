@@ -122,3 +122,7 @@ export const yaacl = createYaacl(createMemoryAdapter());
 ```
 
 The exported yaacl instance is now ready to use.
+
+## Bringing it all together
+
+Now that we know how YAACL works, we can [start using it's API](Using-YAACL.md)
