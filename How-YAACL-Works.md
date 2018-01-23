@@ -111,7 +111,7 @@ Adapters are the persistence layer in YAACL. They store, retrieve and delete rel
 
 There are already predefined adapters like **@yaacl/memory-adapter** and **@yaacl/mongoose-adapter** but they can also be written from scratch without much sweat. To see how you can implement adapters yourself, check out this [chapter](./Authoring-Adapters).
 
-Beside of the information there is not much to it. Adapter may or may not require options to run property, but the memory adapter for example runs just out of the box. All you have to do is to provide the adapter when you create a YAACL instance:
+Beside of these informations there is not much to it. Adapter may or may not require options to run property, but the memory adapter for example runs just out of the box. All you have to do is to provide the adapter when you create a YAACL instance:
 
 ```ts
 // src/create-yaacl.ts
