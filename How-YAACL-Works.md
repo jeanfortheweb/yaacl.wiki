@@ -154,4 +154,4 @@ The exported yaacl instance is now ready to use.
 
 ## Bringing it all together
 
-Now that we know how YAACL works, we can [start using it's API](Using-YAACL.md)
+Now that we know how YAACL works, we can [start using it's API](https://github.com/jeanfortheweb/yaacl/wiki/Using-YAACL)
