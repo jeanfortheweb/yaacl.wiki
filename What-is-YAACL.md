@@ -4,4 +4,4 @@ YAACL is a framework that helps you to define an ACL. ACL stands for **Access Co
 
 YAACL does not manage the authentication, or, in other words, the login of a user. This happens outside of YAACL and can be done in any way you like to.
 
-Just follow [this link](./How-YAACL-Works.md) to get an idea about how that works.
+Just follow [this link](How-YAACL-Works.md) to get an idea about how that works.
