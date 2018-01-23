@@ -12,9 +12,9 @@ import { User, BlogPost } from './models';
 
 export const getCurrentUser = (): User => { // ... }
 
-export const save = async (model: BlogPost | User): Promise<any> => { // ... }
-export const update = async (model: BlogPost | User): Promise<any> => { // ... }
-export const remove = async (model: BlogPost | User): Promise<any> => { // ... }
+export const save = async (model: BlogPost): Promise<any> => { // ... }
+export const update = async (model: BlogPost: Promise<any> => { // ... }
+export const remove = async (model: BlogPost): Promise<any> => { // ... }
 ```
 
 Pretty straight forward. Just a couple of pseudo methods that represent some application flow.
@@ -175,9 +175,10 @@ import { User, BlogPost } from './models';
 
 export const getCurrentUser = (): User => { // ... }
 
-export const save = async (model: BlogPost | User): Promise<any> => { // ... }
-export const update = async (model: BlogPost | User): Promise<any> => { // ... }
-export const remove = async (model: BlogPost | User): Promise<any> => { // ... }
+
+export const save = async (model: BlogPost): Promise<any> => { // ... }
+export const update = async (model: BlogPost: Promise<any> => { // ... }
+export const remove = async (model: BlogPost): Promise<any> => { // ... }
 ```
 
 ```ts
