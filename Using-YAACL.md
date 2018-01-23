@@ -9,7 +9,6 @@ Let's say there is some code in you application that will create a blog post. Bu
 ```ts
 // src/application.ts
 import { User, BlogPost } from './models';
-import { ObjectIdentity } from '@yaacl/core';
 
 export const getCurrentUser = (): User => { // ... }
 
