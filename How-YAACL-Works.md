@@ -90,7 +90,7 @@ enum Privileges {
 }
 ```
 
-Since we are using bitmask, we can mix and match them as we want later on and even use them as "virtual roles, like:
+Since we are using bitmasks, we can mix and match them as we want later on and even use them as "virtual roles", like:
 
 ```ts
 // src/constants.ts
