@@ -143,7 +143,7 @@ There are already predefined adapters like **@yaacl/memory-adapter** and **@yaac
 Beside of these informations there is not much to it. Adapters may or may not require options to run properly, but the memory adapter for example runs just out of the box. All you have to do is to provide the adapter when you create a YAACL instance:
 
 ```ts
-// src/create-yaacl.ts
+// src/yaacl.ts
 import { create as createYaacl } from '@yaacl/core';
 import { create as createMemoryAdapter } from '@yaacl/memory-adapter';
 
