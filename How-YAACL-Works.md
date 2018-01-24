@@ -115,7 +115,7 @@ enum Privileges {
   WRITE = 2,
   CREATE = 4,
   REMOVE = 8,
-  OWNER = 16
+  OWNER = 16,
   ALL = READ | WRITE | CREATE | REMOVE | OWNER,
 }
 ```
