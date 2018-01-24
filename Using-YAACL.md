@@ -163,10 +163,10 @@ export const BLOG_ADMIN_PRIVILEGES =
 
 ```ts
 // src/yaacl.ts
-import { create as createYaacl } from '@yaacl/core';
-import { create as createMemoryAdapter } from '@yaacl/memory-adapter';
+import { Yaacl } from '@yaacl/core';
+import { MemoryAdapter } from '@yaacl/memory-adapter';
 
-export const yaacl = createYaacl(createMemoryAdapter());
+export const yaacl = new Yaacl(new MemoryAdapter());
 ```
 
 ```ts
