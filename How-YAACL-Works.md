@@ -115,7 +115,8 @@ enum Privileges {
   WRITE = 2,
   CREATE = 4,
   REMOVE = 8,
-  ALL = READ | WRITE | CREATE | REMOVE,
+  OWNER = 16
+  ALL = READ | WRITE | CREATE | REMOVE | OWNER,
 }
 ```
 
@@ -144,10 +145,10 @@ Beside of these informations there is not much to it. Adapters may or may not re
 
 ```ts
 // src/yaacl.ts
-import { create as createYaacl } from '@yaacl/core';
-import { create as createMemoryAdapter } from '@yaacl/memory-adapter';
+import { Yaacl } from '@yaacl/core';
+import { MemoryAdapter } from '@yaacl/memory-adapter';
 
-export const yaacl = createYaacl(createMemoryAdapter());
+export const yaacl = new Yaacl(new MemoryAdapter());
 ```
 
 The exported yaacl instance is now ready to use.
