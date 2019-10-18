@@ -34,7 +34,7 @@ class User implements SecurityIdentity {
 	public email: String;
 	
 	public getSecurityId() {
-		return `user:${this.id`
+		return `user:${this.id}`
 	}
 }
 ```
